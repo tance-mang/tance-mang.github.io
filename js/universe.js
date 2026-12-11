@@ -54,7 +54,7 @@
   /* ------------------------------------------------------------------ */
   function initHero() {
     var word = $('.hero-word');
-    if (word && !T.reduced) {
+    if (word && !T.reduced && !document.documentElement.hasAttribute("data-stellar")) {
       var text = word.textContent.trim();
       word.textContent = '';
       text.split('').forEach(function (ch, i) {
@@ -65,7 +65,7 @@
     }
 
     var cv = $('#hero-canvas');
-    if (cv && T.cosmos) {
+    if (cv && T.cosmos && !document.documentElement.hasAttribute("data-stellar")) {
       T.engine(T.cosmos(cv, {
         fit: true,
         density: T.small ? 0.00008 : 0.00016,

@@ -1,0 +1,71 @@
+@font-face { font-family: "Stellar Mang"; src: url('/assets/fonts/mang.woff2') format('woff2'); font-weight:200; font-display:swap; }
+.hero-word { cursor:pointer; outline-offset:14px; min-height:.95em; }
+.hero-word:focus-visible { outline:1px solid #F8DDA2; }
+.stellar-label { display:block; background:linear-gradient(174deg,#fff 12%,#D9C5FF 54%,#A78BFA); background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent; transition:filter .3s; }
+.stellar-mang .stellar-label { font-family:"Stellar Mang","Microsoft YaHei",sans-serif; letter-spacing:0; font-size:1.5em; position:absolute; inset:0; translate:0 -18px; display:flex; align-items:center; justify-content:center; background-image:linear-gradient(155deg,#FFF4D6,#D9C5FF 50%,#A78BFA); }
+.hero-word:hover .stellar-label { filter:drop-shadow(0 0 9px #F8DDA233); }
+.stellar-canvas { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:5; }
+.stellar-motion { position:absolute; bottom:20px; right:24px; z-index:8; color:#c5bbd8; border:1px solid #d9c5ff33; background:#100e22aa; padding:8px 12px; font:inherit; font-size:11px; cursor:pointer; }
+.stellar-motion:focus-visible { outline:1px solid #F8DDA2; }
+.stellar-active .hero-planet { filter:brightness(calc(1 + var(--stellar-energy,0) * .12)); }
+.stellar-active .hero-word::before { opacity:calc(.65 + var(--stellar-energy,0) * .25); }
+.stellar-reduced .hero-word::before { animation:none; }
+@media(max-width:600px) { .stellar-motion { bottom:10px; right:12px; font-size:10px; } }
+
+.stellar-measure { visibility:hidden; display:block; }
+.stellar-label { position:absolute; inset:0; }
+
+.stellar-reduced .hero-canvas { opacity:0; }
+.stellar-reduced *, .stellar-reduced *::before, .stellar-reduced *::after { animation:none !important; }
+.stellar-debug { position:absolute; bottom:60px; right:24px; z-index:9; background:#100e22; color:#D9C5FF; padding:12px; font-size:12px; }
+.stellar-debug label { display:block; margin:8px 0; }
+
+.hero-rings { filter:brightness(calc(1 + var(--stellar-energy,0) * .4)); }
+.hero-rings::after { content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at var(--stellar-light-x,50%) 50%,#d9c5ff12,transparent 45%); }
+
+/* Each identity opens its own space while the navigation remains anchored. */
+.hero-id { translate:0 calc(var(--stellar-form,0) * -35px); letter-spacing:calc(.25em + var(--stellar-form,0) * .04em); }
+.hero-cta { translate:0 calc(var(--stellar-form,0) * 35px); }
+.hero-data { translate:0 calc(var(--stellar-form,0) * 42px); background:rgba(12,10,25,.35); }
+.hero-rings { scale:calc(1 + var(--stellar-form,0) * -.08) calc(1 + var(--stellar-form,0) * .12); }
+@media(max-width:600px) {
+  .hero-id { translate:0 calc(var(--stellar-form,0) * -24px); }
+  .stellar-mang .stellar-label { translate:0 -18px; }
+}
+
+/* V4: scene typography, semantic HTML stays available to assistive technology. */
+.hero { min-height:850px; height:max(850px,100svh); overflow:hidden; }
+.hero-stack { position:absolute; inset:0; width:100%; transform:none!important; pointer-events:none; }
+.hero-word { position:absolute!important; width:1px!important; height:1px!important; min-height:0; overflow:hidden; clip-path:inset(50%); margin:0; padding:0; outline:none; }
+.hero-word::before { display:none; }
+.hero-id { position:absolute; left:6%; top:30%; margin:0; width:120px; display:flex; flex-direction:column; align-items:flex-start; font-size:9px; line-height:2; translate:0 calc(var(--stellar-form,0) * -35px); }
+.hero-id .sep { display:none; }
+.hero-id>span:last-child { position:absolute; left:calc(82vw - 120px); top:120px; width:100px; line-height:2; }
+.hero-cta { position:absolute; left:6%; bottom:125px; translate:none; pointer-events:auto; margin:0; }
+.hero-data { position:absolute; right:6%; bottom:125px; width:auto; display:grid; grid-template-columns:repeat(2,minmax(105px,1fr)); gap:18px 28px; margin:0; padding:0; background:none; border:0; translate:none; text-align:left; }
+.hero-data .hd-cell { border:0; padding:0; background:none; }
+.hero-data dt { font-size:9px; }.hero-data dd { font-size:17px; }
+.scroll-hint { bottom:18px; }
+.stellar-identity-control { position:absolute; bottom:26px;left:26px;z-index:9;background:transparent;border:0;color:#c5bbd8;font:inherit;font-size:11px;cursor:pointer;padding:6px; }
+.stellar-identity-control:focus-visible { outline:1px solid #F8DDA2;outline-offset:3px; }
+@media(max-width:700px) {
+ .hero { min-height:900px;height:max(900px,100svh); }
+ .hero-id { left:7%;top:17%;width:auto;flex-direction:row;gap:14px;translate:none;font-size:8px; }
+ .hero-id>span:last-child { display:none; }
+ .hero-cta { left:7%;bottom:245px;right:7%;display:flex;justify-content:flex-start;gap:12px; }
+ .hero-data { left:7%;right:7%;bottom:110px;grid-template-columns:repeat(2,1fr);gap:18px; }
+ .scroll-hint { bottom:24px; }
+ .stellar-motion { bottom:20px;right:12px; }
+ .stellar-identity-control { bottom:20px;left:12px; }
+}
+/* Navigation remains independently scrollable so every original link is reachable. */
+.nav-links { min-width:0; overflow-x:auto; scrollbar-width:thin; }
+
+@media(max-width:700px) {
+ .orbit-nav { flex-wrap:wrap; gap:10px; padding:12px 16px; }
+ .orbit-nav .nav-links { flex:1 1 100%; display:flex; flex-wrap:wrap; justify-content:flex-start; gap:10px 16px; overflow:visible; }
+ .orbit-nav .nav-links a { font-size:9px; white-space:nowrap; }
+}
+
+.hero .scroll-hint { position:absolute;left:50%;top:auto;bottom:20px;margin:0;transform:translateX(-50%); }
+.hero .scroll-hint .bar { height:30px; }

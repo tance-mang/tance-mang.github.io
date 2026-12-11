@@ -1,0 +1,1604 @@
+{
+  "automaticTransitions": 6,
+  "states": [
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 19.694163696060315,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 23.81952203682068,
+      "composition": 0.044564529901892726
+    },
+    {
+      "identity": 0,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 32.42754378284029,
+      "composition": 0.11454020484958231
+    },
+    {
+      "identity": 0,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.963947355929054,
+      "composition": 0.3267444032160076
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 23.097312074434626,
+      "composition": 0.5732210078045483
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 30.813268607765224,
+      "composition": 0.7073950952477603
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 32.87670752191692,
+      "composition": 0.9086538013433737
+    },
+    {
+      "identity": 0,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.996070194104288,
+      "composition": 0.9988332318275492
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 21.459061815970184,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 23.920228561557277,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 20.50445543016258,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.966325936692353,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 22.11251082652768,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 23.956683742520624,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.285869481374153,
+      "composition": 0.9730547826194281
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.63312458818438,
+      "composition": 0.8094861291467524
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.96352757685975,
+      "composition": 0.5806414686609489
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 31.31211372587166,
+      "composition": 0.39784954900264446
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 31.54335956497915,
+      "composition": 0.17905581760390699
+    },
+    {
+      "identity": 1,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 32.40450846711915,
+      "composition": 0.05147768215871151
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.37877252774652,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 19.380102991659466,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.324102180940812,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 20.019958497951755,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.81675702395464,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.070525065703222,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.65040367282205,
+      "composition": 0.044584151483970956
+    },
+    {
+      "identity": 0,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 19.68006433710849,
+      "composition": 0.2085568941587622
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.66853650536702,
+      "composition": 0.4485077605235577
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 29.08443930504866,
+      "composition": 0.6592282000663509
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 32.35726064530034,
+      "composition": 0.8491740036828265
+    },
+    {
+      "identity": 0,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 27.282141136110067,
+      "composition": 0.9915669279999988
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.06289043170083,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.169898957162935,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.266630757130876,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.871661800274026,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.740540765753984,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.69261275240135,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.67408662851316,
+      "composition": 0.9930322979999995
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.697818460247067,
+      "composition": 0.875520111006462
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 22.78234106286545,
+      "composition": 0.6593543930740358
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 28.101858357501193,
+      "composition": 0.4707207793071404
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.248896882584656,
+      "composition": 0.24643986810176866
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 33.464686943093085,
+      "composition": 0.1147163867062887
+    },
+    {
+      "identity": 1,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 31.92329922915473,
+      "composition": 0.007025380153826144
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 38.60824835686575,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.09359906322041,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.730598902464642,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.419426396339386,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.308366326281384,
+      "composition": 0
+    },
+    {
+      "identity": 0,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.876496729747892,
+      "composition": 7.042453058212906e-05
+    },
+    {
+      "identity": 0,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 19.053901301841645,
+      "composition": 0.08240871326078807
+    },
+    {
+      "identity": 0,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 22.28806058711228,
+      "composition": 0.2592069732155495
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 29.448765396790723,
+      "composition": 0.47785937848605875
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 27.68600219332849,
+      "composition": 0.7204957848353372
+    },
+    {
+      "identity": 0,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.608988983441925,
+      "composition": 0.9129476932501538
+    },
+    {
+      "identity": 0,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 26.734522157132368,
+      "composition": 0.9996914261009567
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 22.62357825561617,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.76722281929274,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.704094468022145,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.67659038953223,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 16.670270575137437,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 18.7052991960706,
+      "composition": 1
+    },
+    {
+      "identity": 1,
+      "phase": "AWAKENING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 17.824358921525402,
+      "composition": 0.990026460411154
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 21.0720268247518,
+      "composition": 0.8599633625076328
+    },
+    {
+      "identity": 1,
+      "phase": "DISINTEGRATING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.644752957850603,
+      "composition": 0.6310217784957759
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 25.647866430349907,
+      "composition": 0.383432634385504
+    },
+    {
+      "identity": 1,
+      "phase": "REASSEMBLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 24.211858150471915,
+      "composition": 0.1563823736991634
+    },
+    {
+      "identity": 1,
+      "phase": "SETTLING",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 27.613340013809758,
+      "composition": 0.027007664626855776
+    },
+    {
+      "identity": 0,
+      "phase": "IDLE",
+      "bounds": [
+        {
+          "x": 308,
+          "y": 322,
+          "width": 762,
+          "height": 130
+        },
+        {
+          "x": 570,
+          "y": 192,
+          "width": 414,
+          "height": 388
+        }
+      ],
+      "frameMs": 21.890500374040954,
+      "composition": 0
+    }
+  ],
+  "geometry": {
+    "cta": {
+      "x": 86.390625,
+      "y": 727.75,
+      "width": 273.796875,
+      "height": 47.25,
+      "top": 727.75,
+      "right": 360.1875,
+      "bottom": 775,
+      "left": 86.390625
+    },
+    "stats": {
+      "x": 1094.390625,
+      "y": 654,
+      "width": 259.21875,
+      "height": 121,
+      "top": 654,
+      "right": 1353.609375,
+      "bottom": 775,
+      "left": 1094.390625
+    },
+    "scroll": {
+      "x": 657.8984375,
+      "y": 824.25,
+      "width": 124.203125,
+      "height": 55.75,
+      "top": 824.25,
+      "right": 782.1015625,
+      "bottom": 880,
+      "left": 657.8984375
+    },
+    "overflow": false,
+    "bodyHeight": 9276
+  },
+  "scrollWorked": true,
+  "statuses": [
+    {
+      "path": "2026/05/01/app-story/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/03/auto-blog-agent/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/04/auto-blog-agent-build/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/04/writing-with-ai/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/05/before-retrying/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/05/workflow-guardian/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/07/chatgpt-to-codex/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/07/choosing-blog-images/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/08/universe-thoughts/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/15/redesign-publishing-contract/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/15/room-to-change-direction/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/11/15/spending-trap-street/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/12/11/competition-version-two/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/12/11/ctf-tools-first/index.html",
+      "status": 200
+    },
+    {
+      "path": "2026/12/11/network-lab-save/index.html",
+      "status": 200
+    },
+    {
+      "path": "404.html",
+      "status": 200
+    },
+    {
+      "path": "about.html",
+      "status": 200
+    },
+    {
+      "path": "archives/index.html",
+      "status": 200
+    },
+    {
+      "path": "create.html",
+      "status": 200
+    },
+    {
+      "path": "fragments/index.html",
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "status": 200
+    },
+    {
+      "path": "observe.html",
+      "status": 200
+    },
+    {
+      "path": "orbit/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/auto-blog-agent/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/chinese-webnovel-skills/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/nuanxiaoquan-app/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/omni-insight-studio/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/repostyle-memory/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/secunpack-skills/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/spending-trap/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/weidingyi/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/workflow-guardian/index.html",
+      "status": 200
+    },
+    {
+      "path": "projects/xunwei-liusheng/index.html",
+      "status": 200
+    }
+  ],
+  "mobile": {
+    "overflow": false,
+    "navOverflow": false
+  },
+  "reduced": "true",
+  "errors": []
+}
