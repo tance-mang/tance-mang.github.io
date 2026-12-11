@@ -5,10 +5,34 @@
     <link>https://tance-mang.github.io/</link>
     <description>做出来的东西和想过的事情，放在同一个站点里。 Create 与 Observe 两侧的技术记录与思考。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 16 Nov 2026 01:07:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:14:02 GMT</lastBuildDate>
     <managingEditor>tance_mang@qq.com (tance-mang)</managingEditor>
     <webMaster>tance_mang@qq.com (tance-mang)</webMaster>
     <atom:link href="https://tance-mang.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>我把 CTF 备赛题库改成了先上手工具</title>
+      <link>https://tance-mang.github.io/2026/12/11/ctf-tools-first/</link>
+      <guid isPermaLink="true">https://tance-mang.github.io/2026/12/11/ctf-tools-first/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
+      <description>从一份训练索引走到靶场入口，记录我最近调整学习方式的过程。</description>
+      <category>安全 / 学习</category>
+    </item>
+    <item>
+      <title>比赛交上去的，是我来得及做完的那个版本</title>
+      <link>https://tance-mang.github.io/2026/12/11/competition-version-two/</link>
+      <guid isPermaLink="true">https://tance-mang.github.io/2026/12/11/competition-version-two/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
+      <description>关于《消费陷阱》的参赛记录，以及还留在计划里的 2.0。</description>
+      <category>比赛 / 开发复盘</category>
+    </item>
+    <item>
+      <title>网络实验做到一半，我才发现自己没保存</title>
+      <link>https://tance-mang.github.io/2026/12/11/network-lab-save/</link>
+      <guid isPermaLink="true">https://tance-mang.github.io/2026/12/11/network-lab-save/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:00:00 GMT</pubDate>
+      <description>第二部分要接着第一部分做时，实验环境也成了需要交付的东西。</description>
+      <category>网络 / 实验记录</category>
+    </item>
     <item>
       <title>博客可以大改，发文章的路得留着</title>
       <link>https://tance-mang.github.io/2026/11/15/redesign-publishing-contract/</link>
