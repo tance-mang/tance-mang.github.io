@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoulDesk · 栖灵 — 作品 · TANCE</title>
+  <meta name="description" content="把一张立绘变成能在 Windows 桌面上陪你专注的伙伴。">
+  <link rel="canonical" href="https://tance-mang.github.io/projects/souldesk/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SoulDesk · 栖灵 — TANCE Projects">
+  <meta property="og:description" content="把一张立绘变成能在 Windows 桌面上陪你专注的伙伴。">
+  <meta property="og:url" content="https://tance-mang.github.io/projects/souldesk/">
+  <link rel="alternate" type="application/rss+xml" title="TANCE · Neural Orbit" href="/feed.xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/universe.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"SoulDesk · 栖灵",
+   "url":"https://tance-mang.github.io/projects/souldesk/","description":"把一张立绘变成能在 Windows 桌面上陪你专注的伙伴。",
+   "applicationCategory":"DeveloperApplication","programmingLanguage":"Python",
+   "sameAs":"https://github.com/tance-mang/SoulDesk"}
+  </script>
+</head>
+<body>
+  <div class="bg-veil"></div>
+  <canvas id="neural-net" aria-hidden="true"></canvas>
+  <div class="bg-grain"></div>
+
+  <header class="sub-header">
+    <a href="/" class="sub-logo">TANCE</a>
+    <nav class="sub-nav">
+      <a href="/create.html">Create</a>
+      <a href="/observe.html">Observe</a>
+      <a href="/projects/" class="is-current">Projects</a>
+      <a href="/archives/">Archive</a>
+      <a href="/fragments/">Fragments</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="sub-shell pdetail">
+    <section class="pdetail-hero">
+      <span class="sub-eyebrow">开源工具</span>
+      <h1 class="sub-title">SoulDesk · 栖灵</h1>
+      <p class="sub-line">把一张立绘变成能在 Windows 桌面上陪你专注的伙伴。</p>
+      <div class="tag-line" style="margin-top:20px;"><a class="chip" href="/archives/#tag-AI">#AI</a> <a class="chip" href="/archives/#tag-%E6%A1%8C%E5%AE%A0">#桌宠</a> <a class="chip" href="/archives/#tag-%E5%BC%80%E6%BA%90">#开源</a> <a class="chip" href="/archives/#tag-Python">#Python</a> <a class="chip" href="/archives/#tag-Agent%20Skills">#Agent Skills</a></div>
+      <div class="pdetail-grid"><div class="pstat"><span class="k">状态</span><span class="v">Beta</span></div><div class="pstat"><span class="k">可见性</span><span class="v">公开仓库</span></div><div class="pstat"><span class="k">语言</span><span class="v">Python</span></div><div class="pstat"><span class="k">起始</span><span class="v">2026-12-15</span></div><div class="pstat"><span class="k">最近推送</span><span class="v">2026-12-16</span></div><div class="pstat"><span class="k">License</span><span class="v">MIT</span></div><div class="pstat"><span class="k">Stars / Forks</span><span class="v">0 / 0</span></div></div>
+      <div class="club-actions" style="justify-content:flex-start;margin-top:26px;">
+        <a class="btn" href="https://github.com/tance-mang/SoulDesk" target="_blank" rel="noopener">打开仓库 <i class="arrow">→</i></a>
+        <a class="btn btn--ghost" href="/projects/">返回作品星系</a>
+      </div>
+    </section>
+
+    <section class="pblock"><h2>背景</h2><p>有了一张喜欢的角色图，还需要透明窗口、动作和本地设置才能让它在桌面上生活。</p></section>
+    <section class="pblock"><h2>问题</h2><p>怎样让单张图片与多帧角色共用同一套交互，又让用户自己决定是否连接模型？</p></section>
+    <section class="pblock"><h2>技术实现</h2><ul><li>Qt 透明窗口处理拖动、睡眠、投喂和专注陪伴。</li><li>工坊与 Creator Skill 共用角色包校验器，图片与人格可以独立更新。</li><li>按角色保存本地对话，模型对话和主动发言分别开启。</li></ul></section>
+    <section class="pblock"><h2>实际验证</h2><ul><li>Windows 源码版验证了页面加载、动作绘制、离线聊天和角色切换。</li><li>使用单图小猫测试人格更新后图片内容不变。</li></ul></section>
+    <section class="pblock"><h2>局限与未完成</h2><ul><li>目前面向 Windows，安装包未签名。</li><li>语音取决于系统语音包。在线模型需要自行配置。</li></ul></section>
+
+    <section class="pblock"><h2>版本记录</h2><div class="pvers">
+      <div class="pvers-row">
+        <span class="ver">1.0.0-beta.1</span>
+        <span class="txt">Windows 公开测试 <span class="signal-when">2026-12-16</span><br><span class="signal-when">发布紫汐、桌面端、角色工坊与 Creator Skill。</span></span>
+      </div></div></section>
+    
+
+    <p class="signal-note" style="margin-top:40px;">
+      本页内容取自 https://github.com/tance-mang/SoulDesk 的 README / CHANGELOG 与 GitHub 仓库元数据，观测日期 2026-12-16。
+      数字与状态会随仓库变化，页面不做推测性补充。
+    </p>
+
+    <footer class="post-foot">
+      <a href="/projects/">← back to galaxy</a>
+      <a href="/">tance</a>
+    </footer>
+  </main>
+
+  <script src="/js/script.js"></script>
+  <script src="/js/universe.js"></script>
+</body>
+</html>
